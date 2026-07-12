@@ -1,0 +1,23 @@
+.userTransactionWrapper {
+  /* width: 1280px; */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.tabMenuFrame {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  gap: 16px;
+}
+.menuTab {
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 16px;
+}
+.currentTab {
+  background-color: black;
+  color: white;
+  font-weight: 600;
+}

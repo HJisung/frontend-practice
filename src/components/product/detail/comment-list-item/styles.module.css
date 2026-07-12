@@ -1,0 +1,56 @@
+.commentFrame {
+  width: 1280px;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  /* border-bottom: 1px solid #e4e4e4; */
+  gap: 18px;
+}
+.commentInfo {
+  height: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.commentInfoLeft {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.commentWriterIcon {
+  width: 24px;
+  height: 24px;
+}
+.commentWriter {
+  font-weight: 300;
+  font-size: 14px;
+  color: #5f5f5f;
+}
+.commentInfoRight {
+  display: flex;
+  justify-content: end;
+  gap: 8px;
+  align-items: center;
+}
+.commentEdit {
+  width: 24px;
+  height: 24px;
+}
+.commentDelBtn {
+  width: 24px;
+  height: 24px;
+}
+.commentContents {
+  font-size: 16px;
+  font-weight: 400;
+  color: #333333;
+}
+.commentCreatedAt {
+  font-size: 14px;
+  font-weight: 400;
+  color: #818181;
+}
+@media (max-width: 1280px) {
+  .commentFrame {
+    width: 781px;
+  }
+}

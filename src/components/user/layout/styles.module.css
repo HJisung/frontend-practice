@@ -1,0 +1,74 @@
+.userMainWrapper {
+  width: 1280px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.userMainHeader {
+  height: 36px;
+  line-height: 36px;
+  font-size: 28px;
+  font-weight: 700;
+}
+.userInfoFrame {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 8px;
+  border: #e4e4e4 solid 1px;
+  padding: 24px;
+  gap: 12px;
+}
+.userInfoTitle {
+  height: 24px;
+  line-height: 24px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.userInfoProfileFrame {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.underline {
+  border: 1px solid #e4e4e4;
+}
+.profileImage {
+  width: 40px;
+  height: 40px;
+}
+.userInfoPointFrame {
+  width: 100%;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  gap: 8px;
+}
+.userInfoPointCash {
+  font-size: 20px;
+}
+.sectionFrame {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sectionRow {
+  width: 100%;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+}
+.active {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+@media (max-width:1280px) {
+  .userMainWrapper{
+    width: 781px;
+  }
+}

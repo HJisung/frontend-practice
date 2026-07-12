@@ -1,0 +1,87 @@
+.boardsListContainer {
+  width: 1280px;
+  padding: 24px 48px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 0px 20px 0px #00000014;
+  border-radius: 16px;
+}
+
+.tableFrame {
+  position: relative;
+  width: 100%;
+  height: 52px;
+  padding: 16px 24px;
+  display: grid;
+  grid-template-columns: 1fr 4fr 1fr 1fr;
+
+  gap: 8px;
+  border: 1px solid #f2f2f2;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tableHeader {
+  border: none;
+  font-weight: 500;
+  color: #1c1c1c;
+  font-size: 16px;
+}
+.tableNumber {
+  /* width: 64px; */
+  height: 20px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 20px;
+  font-weight: 300;
+  color: #919191;
+}
+
+.tableTitle {
+  /* width: 848px; */
+  height: 20px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #1c1c1c;
+}
+.tableTitle.tableHeader {
+  font-size: 16px;
+}
+.tableWriter {
+  /* width: 100px; */
+  height: 20px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 20px;
+  color: #333333;
+}
+
+.tableDate {
+  /* width: 100px; */
+  height: 20px;
+  font-size: 14px;
+  font-weight: 300;
+  text-align: center;
+  line-height: 20px;
+  color: #919191;
+}
+
+.deleteBtn {
+  display: none;
+  position: absolute;
+  top: 14px;
+  right: 6px;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+  line-height: 24px;
+}
+.tableFrame:hover .deleteBtn {
+  display: block;
+}
+@media (max-width:1280px) {
+  .boardsListContainer{
+    width: 781px;
+    border: none;
+  }
+}

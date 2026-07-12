@@ -1,0 +1,11 @@
+
+.commentsListBody {
+  width: 1280px;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width:1280px) {
+  .commentsListBody{
+    width:781px;
+  }
+}

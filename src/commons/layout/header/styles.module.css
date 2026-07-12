@@ -1,0 +1,46 @@
+.headerWrapper {
+  width: 1280px;
+  /* width: 781px; */
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.headerLeftFrame {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.headerNavFrame {
+  display: flex;
+  min-width: 380px;
+  gap: 16px;
+}
+
+.headerItem {
+  line-height: 52px;
+  height: 52px;
+  text-align: center;
+}
+.headerCurrentItem {
+  font-weight: bold;
+  border-bottom: 4px solid black;
+}
+
+.headerLoginBtn {
+  height: 40px;
+  border-radius: 20px;
+  background-color: black;
+  padding: 8px 12px;
+  color: white;
+  display: flex;
+  gap: 8px;
+}
+
+/* Desktop 기본은 그대로 두고, 781px 이하에서만 덮어씀 */
+@media (max-width: 1280px) {
+  .headerWrapper {
+    width: 781px;
+    padding: 0 20px;
+  }
+}

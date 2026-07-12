@@ -1,0 +1,95 @@
+
+.detailBody {
+  width: 1280px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.detailTitle {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.detailInfoFrame {
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.detailInfoRow {
+  display: flex;
+  justify-content: space-between;
+}
+.detailProfileFrame {
+  display: flex;
+  gap: 8px;
+}
+.detailWriter {
+  font-size: 14px;
+  color: #5f5f5f;
+}
+.detailDate {
+  font-size: 14px;
+  color: #818181;
+}
+.detailIcon {
+  width: 24px;
+  height: 24px;
+}
+.underline {
+  height: 1px;
+  border: 1px solid #e4e4e4;
+}
+.detailMetadataFrame {
+  display: flex;
+  justify-content: end;
+  gap: 16px;
+}
+.detailPic {
+  width: 300px;
+}
+.detailYoutubeThumbnail {
+  height: 512px;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.videoWrapper {
+  width: 100%;
+  max-width: 868px;   /* 데스크탑 최대 크기 */
+  aspect-ratio: 16 / 9;
+}
+.detailGoodOrBad,
+.BtnFrame {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+.detailLikedFrame {
+  width: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+.detailGoodPoint {
+  color: #f66a6a;
+}
+.detailBtn {
+  width: 115px;
+  height: 40px;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 8px 12px 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+@media (max-width:1280px) {
+  .detailBody{
+    width: 781px;
+  }
+}
